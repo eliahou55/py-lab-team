@@ -1,0 +1,26 @@
+[project]
+name = "velib"
+version = "0.1.0"
+description = "Classement des stations Vélib avec la météo à Paris"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "polars>=2.2.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "rich>=15.0.0",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+velib = "velib.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

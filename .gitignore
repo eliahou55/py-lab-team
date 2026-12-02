@@ -1,0 +1,12 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configuration locale (contient la clé API de chacun)
+configs/.env
+
+# Données générées (on ne versionne que le dossier vide)
+data/*
+!data/.gitkeep
